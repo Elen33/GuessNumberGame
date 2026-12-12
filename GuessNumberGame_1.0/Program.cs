@@ -42,13 +42,15 @@
                 else
                 {
                     Console.WriteLine("恭喜你，猜对了！");
-                    Console.WriteLine($"你一共猜了{maxGuess - remainGuess}次");
-                    break;
+                    Console.WriteLine($"你一共猜了{maxGuess - remainGuess}次。");
+                    Console.ReadKey();
+                    //break;
                 }
                 if (remainGuess == 0)
                 {
                     Console.WriteLine("很遗憾，你没有猜对！");
-                    Console.WriteLine($"正确答案是：{randNumber}");
+                    Console.WriteLine($"正确答案是：{randNumber}。");
+                    Console.ReadKey();
                 }
             }
 
